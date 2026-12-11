@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "exported_at": "2026-12-11T08:12:35.634Z",
+  "preferences": {
+    "view_mode": "list",
+    "eagle_weeks": 4,
+    "anchor_date": "2026-12-08",
+    "first_day_of_week": 0,
+    "theme_preset": "slate_ocean",
+    "color_mode": "light",
+    "language_code": "en",
+    "display_timezone": "Asia/Kuala_Lumpur",
+    "show_holidays": true,
+    "holiday_countries": [
+      "MY",
+      "SG"
+    ],
+    "clashes_only": false,
+    "selected_departments": [],
+    "search_query": "",
+    "clash_rules": {
+      "same_department": true,
+      "cross_resource": true,
+      "holiday_warning": true
+    }
+  },
+  "departments": [
+    {
+      "department_id": "sriti_kaw",
+      "department_name": "SRITI Kawasan",
+      "color_hex": "#2563EB"
+    },
+    {
+      "department_id": "sriti_negeri",
+      "department_name": "SRITI Negeri",
+      "color_hex": "#16A34A"
+    }
+  ],
+  "holidays": [],
+  "events": [
+    {
+      "event_id": "evt_2027_001",
+      "title": "Usrah Fizikal (Doa Selamat dan Bacaan Yasin Sempena Pembukaan Sekolah)",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-01-22T00:00:00+08:00",
+      "end_at": "2027-01-22T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_002",
+      "title": "Majlis Restu Ilmu",
+      "department_id": "sriti_kaw",
+      "start_at": "null",
+      "end_at": "null",
+      "is_all_day": true,
+      "resource_tags": [
+        "januari",
+        "tbd"
+      ],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_003",
+      "title": "Kembara Tahap 2",
+      "department_id": "sriti_kaw",
+      "start_at": "null",
+      "end_at": "null",
+      "is_all_day": true,
+      "resource_tags": [
+        "januari",
+        "tbd"
+      ],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_004",
+      "title": "MAIS (Kawasan)",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-03-25T00:00:00+08:00",
+      "end_at": "2027-03-25T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_005",
+      "title": "PAWS",
+      "department_id": "sriti_negeri",
+      "start_at": "2027-03-29T00:00:00+08:00",
+      "end_at": "2027-04-02T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_006",
+      "title": "MAIS (Negeri)",
+      "department_id": "sriti_negeri",
+      "start_at": "2027-04-10T00:00:00+08:00",
+      "end_at": "2027-04-11T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_007",
+      "title": "Qiamulail (Tahap 1)",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-04-16T00:00:00+08:00",
+      "end_at": "2027-04-17T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_008",
+      "title": "TAQIS",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-04-23T00:00:00+08:00",
+      "end_at": "2027-04-25T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_009",
+      "title": "Himpunan Pendidik PAS",
+      "department_id": "sriti_kaw",
+      "start_at": "null",
+      "end_at": "null",
+      "is_all_day": true,
+      "resource_tags": [
+        "april",
+        "tbd"
+      ],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_010",
+      "title": "Jamboree TKAS (Kawasan)",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-05-07T00:00:00+08:00",
+      "end_at": "2027-05-08T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [
+        "darjah 4, 5 & 6"
+      ],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_011",
+      "title": "Qiamulail (Tahap 2)",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-06-11T00:00:00+08:00",
+      "end_at": "2027-06-12T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_012",
+      "title": "Sambutan Hari Guru Negeri",
+      "department_id": "sriti_negeri",
+      "start_at": "2027-06-13T00:00:00+08:00",
+      "end_at": "2027-06-13T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_013",
+      "title": "PPS",
+      "department_id": "sriti_negeri",
+      "start_at": "2027-06-14T00:00:00+08:00",
+      "end_at": "2027-06-18T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_014",
+      "title": "Jamboree TKAS (Negeri)",
+      "department_id": "sriti_negeri",
+      "start_at": "2027-06-25T00:00:00+08:00",
+      "end_at": "2027-06-27T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [
+        "darjah 4, 5 & 6"
+      ],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_015",
+      "title": "KESUGA (Kawasan)",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-07-03T00:00:00+08:00",
+      "end_at": "2027-07-04T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_016",
+      "title": "Permuafakatan (Report Card)",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-07-08T00:00:00+08:00",
+      "end_at": "2027-07-08T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_017",
+      "title": "KESUGA (Negeri)",
+      "department_id": "sriti_negeri",
+      "start_at": "2027-07-09T00:00:00+08:00",
+      "end_at": "2027-07-11T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_018",
+      "title": "PAS",
+      "department_id": "sriti_negeri",
+      "start_at": "2027-10-18T00:00:00+08:00",
+      "end_at": "2027-10-22T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_019",
+      "title": "Permuafakatan 2",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-11-12T00:00:00+08:00",
+      "end_at": "2027-11-12T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_020",
+      "title": "Jaulah Tahap 1",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-11-23T00:00:00+08:00",
+      "end_at": "2027-11-23T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_021",
+      "title": "Kembara",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-11-23T00:00:00+08:00",
+      "end_at": "2027-11-24T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_022",
+      "title": "Hari Graduasi Tahun 6 (Negeri)",
+      "department_id": "sriti_negeri",
+      "start_at": "2027-11-27T00:00:00+08:00",
+      "end_at": "2027-11-28T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    },
+    {
+      "event_id": "evt_2027_023",
+      "title": "Majlis Anugerah Kecemerlangan",
+      "department_id": "sriti_kaw",
+      "start_at": "2027-12-04T00:00:00+08:00",
+      "end_at": "2027-12-05T23:59:59+08:00",
+      "is_all_day": true,
+      "resource_tags": [],
+      "notes": ""
+    }
+  ]
+}

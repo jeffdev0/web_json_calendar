@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "default_json_source": "./data_snapshot.json",
+  "include_snapshot": true,
+  "generated_at": "2026-12-11T08:12:35.634Z"
+}
